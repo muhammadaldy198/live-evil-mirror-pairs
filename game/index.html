@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LIVE ⇄ EVIL Mirror Pairs — 37 Words That Read as Another Word Backwards</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="stage">
+  <header class="topbar">
+    <div class="brand">LIVE<span class="mirror-mark">⇄</span><span class="evil-word">EVIL</span></div>
+    <div class="tagline">Mirror Pairs · 37 words that read as another word backwards · 74 clues · 6 chapters</div>
+    <div class="hud">
+      <div class="hud-cell"><span class="hud-label">PAIR</span><span id="hud-round">–/37</span></div>
+      <div class="hud-cell"><span class="hud-label">SCORE</span><span id="hud-score">0</span></div>
+      <div class="hud-cell"><span class="hud-label">STREAK</span><span id="hud-streak">0</span></div>
+      <div class="hud-cell"><span class="hud-label">LIVES</span><span id="hud-lives">♥♥♥</span></div>
+    </div>
+  </header>
+
+  <section class="board">
+    <div class="howto" id="howto">
+      <h1>Two clues. One word.<br>Backwards, it is <em>another word</em>.</h1>
+      <div class="demo-row" aria-hidden="true">
+        <div class="clue-card demo-card"><span class="clue-side">CLUE A</span>to exist, to be alive</div>
+        <div class="tiles demo"><span>L</span><span>I</span><span>V</span><span>E</span></div>
+        <div class="flip-arrow">⇄ mirror</div>
+        <div class="tiles demo flipped"><span>E</span><span>V</span><span>I</span><span>L</span></div>
+        <div class="clue-card demo-card"><span class="clue-side">CLUE B</span>wicked, morally bad</div>
+      </div>
+      <ol class="rules">
+        <li><strong>Read both clues.</strong> They describe two different words that are mirror images of each other.</li>
+        <li><strong>Type either word.</strong> The mirror flips it into its partner — LIVE becomes EVIL, GOD becomes DOG.</li>
+        <li><strong>Beat the clock.</strong> 37 pairs in 6 chapters, 3 lives, words grow from 3 letters to 8. Streaks multiply your score.</li>
+      </ol>
+      <button id="start-btn" type="button">Start mirroring →</button>
+      <p class="controls">Controls: type + Enter to answer · H for a mirror hint (−30) · mouse works too</p>
+    </div>
+
+    <div class="play hidden" id="play">
+      <div class="timer-track"><div id="timer-bar"></div></div>
+      <div class="chapter-label" id="chapter-label"></div>
+      <div class="clue-row">
+        <div class="clue-card"><span class="clue-side">CLUE A</span><span id="clue-a"></span></div>
+        <div class="mirror-core">
+          <div class="tiles big" id="tiles"></div>
+          <div class="mirror-caption" id="mirror-caption">type either side of the mirror</div>
+        </div>
+        <div class="clue-card"><span class="clue-side">CLUE B</span><span id="clue-b"></span></div>
+      </div>
+      <form id="answer-form" autocomplete="off">
+        <input id="answer" type="text" placeholder="either side…" aria-label="Your mirror word">
+        <button type="submit">Mirror it</button>
+        <button type="button" id="hint-btn">Hint −30</button>
+      </form>
+      <div class="feedback" id="feedback" role="status"></div>
+      <div class="progress" id="progress"></div>
+    </div>
+
+    <div class="final hidden" id="final">
+      <div class="final-kicker">FINAL VERDICT</div>
+      <h2 id="final-title">You read the world backwards.</h2>
+      <div class="final-stats" id="final-stats"></div>
+      <div class="final-flips" id="final-flips"></div>
+      <button id="again-btn" type="button">Mirror again →</button>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <span>STRESSED ⇄ DESSERTS</span><span>DRAWER ⇄ REWARD</span><span>REPAID ⇄ DIAPER</span><span>DELIVER ⇄ REVILED</span>
+  </footer>
+</main>
+<script src="pairs-data.js"></script>
+<script src="mirror-game.js"></script>
+</body>
+</html>
